@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian Advisory Group | Demo College Project</title>
+<meta name="description" content="Demo consulting website built for a college project. All content is fictional.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+
+<header id="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><img src="images/favicon.svg" alt="" width="30" height="30">Meridian<span>.</span></a>
+    <nav id="menu">
+      <ul>
+        <li><a href="#insights">Insights</a></li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions"><a href="login.html" class="login-link">Log in</a><a href="#contact" class="btn nav-cta">Get in touch</a></div>
+    <button id="burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="shapes">
+    <span class="shape s1"></span><span class="shape s2"></span><span class="shape s3"></span>
+  </div>
+  <canvas id="particles"></canvas>
+  <div class="wrap hero-inner">
+    <p class="eyebrow light-text">Meridian Advisory Group</p>
+    <h1>We help leaders <span id="rotator" class="rotator">transform</span><br>bold decisions into lasting results.</h1>
+    <p class="lead">We partner with organisations across the world to solve their toughest challenges and build lasting performance.</p><div class="hero-note"><span>✦</span> Thoughtful strategy. Meaningful progress.</div>
+    <div class="actions">
+      <a href="#insights" class="btn">Explore our insights</a>
+      <a href="#about" class="btn ghost">Who we are</a>
+    </div>
+  </div>
+  <a href="#insights" class="scroll-down" aria-label="Scroll down"><span></span></a>
+</section>
+
+<section id="insights">
+  <div class="wrap">
+    <p class="eyebrow reveal">Featured insights</p>
+    <h2 class="sec-title reveal">Ideas shaping tomorrow's business</h2>
+    <div class="tabs reveal" id="tabs">
+      <button class="tab active" data-filter="all">All</button>
+      <button class="tab" data-filter="technology">Technology</button>
+      <button class="tab" data-filter="sustainability">Sustainability</button>
+      <button class="tab" data-filter="leadership">Leadership</button>
+    </div>
+    <div class="grid3" id="cards">
+      <a class="card reveal" data-cat="technology" href="#">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Team reviewing technology strategy"></div>
+        <div class="body"><span class="tag">Technology · Article</span><h3>The next wave of enterprise AI adoption</h3><p>How companies are moving from pilot projects to measurable value at scale.</p><span class="more">Read more →</span></div>
+      </a>
+      <a class="card reveal" data-cat="sustainability" href="#">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=85" alt="Wind turbines in a green landscape"></div>
+        <div class="body"><span class="tag">Sustainability · Report</span><h3>Building a resilient low-carbon supply chain</h3><p>Practical steps for reducing emissions without sacrificing growth.</p><span class="more">Read more →</span></div>
+      </a>
+      <a class="card reveal" data-cat="leadership" href="#">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Leaders in a meeting"></div>
+        <div class="body"><span class="tag">Leadership · Podcast</span><h3>Leading teams through constant change</h3><p>Lessons from executives who have navigated major transformations.</p><span class="more">Read more →</span></div>
+      </a>
+      <a class="card reveal" data-cat="technology" href="#">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1000&q=85" alt="Data dashboards on screens"></div>
+        <div class="body"><span class="tag">Technology · Article</span><h3>Turning data into everyday decisions</h3><p>Why the best analytics programmes start with people, not platforms.</p><span class="more">Read more →</span></div>
+      </a>
+      <a class="card reveal" data-cat="sustainability" href="#">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1000&q=85" alt="Modern sustainable city"></div>
+        <div class="body"><span class="tag">Sustainability · Article</span><h3>Designing cities for the next century</h3><p>Urban planning ideas that balance growth, health and the climate.</p><span class="more">Read more →</span></div>
+      </a>
+      <a class="card reveal" data-cat="leadership" href="#">
+        <div class="img"><img loading="lazy" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Colleagues collaborating"></div>
+        <div class="body"><span class="tag">Leadership · Article</span><h3>The habits of high-performing teams</h3><p>Small, repeatable practices that make collaboration work.</p><span class="more">Read more →</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="industries">
+  <div class="wrap">
+    <p class="eyebrow reveal">What we do</p>
+    <h2 class="sec-title reveal">Industries we serve</h2>
+    <div class="industries">
+      <a class="reveal" href="#"><i>🏦</i>Banking &amp; Finance<small>Strategy, risk, digital</small></a>
+      <a class="reveal" href="#"><i>🩺</i>Healthcare<small>Operations, policy, innovation</small></a>
+      <a class="reveal" href="#"><i>⚡</i>Energy &amp; Materials<small>Transition, efficiency</small></a>
+      <a class="reveal" href="#"><i>💻</i>Technology<small>Growth, product, platforms</small></a>
+      <a class="reveal" href="#"><i>🛍️</i>Retail &amp; Consumer<small>Brand, pricing, e-commerce</small></a>
+      <a class="reveal" href="#"><i>🏛️</i>Public Sector<small>Service delivery, reform</small></a>
+      <a class="reveal" href="#"><i>🎓</i>Education<small>Access, outcomes, skills</small></a>
+      <a class="reveal" href="#"><i>🚚</i>Transport &amp; Logistics<small>Networks, automation</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="stats" id="stats">
+  <div class="wrap grid">
+    <div class="reveal"><strong data-count="40" data-suffix="+">0</strong>Countries served</div>
+    <div class="reveal"><strong data-count="3500" data-suffix="">0</strong>Demo consultants</div>
+    <div class="reveal"><strong data-count="25" data-suffix=" yrs">0</strong>Of imaginary experience</div>
+    <div class="reveal"><strong data-count="1200" data-suffix="">0</strong>Sample client projects</div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <div class="photo reveal-left"><img loading="lazy" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=85" alt="Consultants working together"></div>
+    <div class="reveal-right">
+      <p class="eyebrow">About us</p>
+      <h2 class="sec-title" style="margin-bottom:20px">Impact you can measure</h2>
+      <p>Meridian Advisory Group is a fictional consulting firm created for a college web-design project. Our values are collaboration, integrity and curiosity, and we pair deep expertise with practical, hands-on support.</p>
+      <p>From strategy to execution, our teams work side by side with clients to turn ambition into results.</p>
+      <a href="#contact" class="btn">Work with us</a>
+    </div>
+  </div>
+</section>
+
+<section class="light" id="careers">
+  <div class="wrap split">
+    <div class="reveal-left">
+      <p class="eyebrow">Careers</p>
+      <h2 class="sec-title" style="margin-bottom:20px">Grow with extraordinary people</h2>
+      <p>Join a team that values learning, mentorship and diverse perspectives. These sample openings are for demonstration only.</p>
+      <ul class="jobs">
+        <li>Business Analyst <span>Sample City · Full-time</span></li>
+        <li>Associate Consultant <span>Demo Town · Full-time</span></li>
+        <li>Data Scientist <span>Remote · Full-time</span></li>
+        <li>Summer Intern <span>Sample City · 3 months</span></li>
+      </ul>
+      <a href="#" class="btn">View all roles</a>
+    </div>
+    <div class="photo reveal-right"><img loading="lazy" src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="Young professionals in an office"></div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="wrap">
+    <p class="eyebrow reveal">Client voices (fictional)</p>
+    <div class="slider reveal" id="slider">
+      <blockquote class="slide active"><p>"Meridian helped us rethink our operating model in just six months."</p><cite>— Alex Demo, CEO, Sample Corp</cite></blockquote>
+      <blockquote class="slide"><p>"A thoughtful partner who worked alongside our team every step of the way."</p><cite>— Jamie Example, COO, Test Industries</cite></blockquote>
+      <blockquote class="slide"><p>"Their data-driven approach unlocked savings we did not know existed."</p><cite>— Sam Sample, CFO, Placeholder Ltd</cite></blockquote>
+      <div class="dots" id="dots"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap split" style="align-items:start">
+    <div class="contact-info reveal-left">
+      <p class="eyebrow">Contact us</p>
+      <h2 class="sec-title" style="margin-bottom:20px">Let's start a conversation</h2>
+      <p><strong>Address</strong>123 Demo Street, Sample City, 000000, Demoland</p>
+      <p><strong>Phone</strong>+00 000 000 0000</p>
+      <p><strong>Email</strong>info@example.com</p>
+      <p><strong>Hours</strong>Mon – Fri, 9:00 AM – 6:00 PM</p>
+    </div>
+    <form id="contactForm" class="reveal-right" novalidate>
+      <input type="text" name="name" placeholder="Full name" required>
+      <input type="email" name="email" placeholder="Email address" required>
+      <input type="text" name="subject" placeholder="Subject">
+      <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+      <button class="btn" type="submit">Send message</button>
+      <p id="formMsg" class="form-msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><div class="logo" style="color:#fff;margin-bottom:12px">Meridian<span>.</span></div><p>A fictional consulting firm built for a college project.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="#insights">Insights</a></li><li><a href="#industries">Industries</a></li><li><a href="#about">About</a></li></ul></div>
+      <div><h4>Join us</h4><ul><li><a href="#careers">Careers</a></li><li><a href="#">Internships</a></li><li><a href="#">Graduates</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="#">LinkedIn (demo)</a></li><li><a href="#">X (demo)</a></li><li><a href="#">YouTube (demo)</a></li></ul></div>
+    </div>
+    <div class="copy">© 2026 Meridian Advisory Group (demo). Not a real company. Created for educational purposes.</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Back to top">↑</button>
+<script src="js/main.js"></script>
+<style>.nav-actions{display:flex;align-items:center;gap:20px}.login-link{font-size:14px;font-weight:700;color:#536b4d}.hero-note{margin-top:28px;color:#f0e8da;font-size:14px;letter-spacing:.04em}.hero-note span{color:#e5b18c;margin-right:8px}@media(max-width:900px){.nav-actions{margin-left:auto;margin-right:14px}.nav-cta{display:none!important}}</style>
+</body>
+</html>
